@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="user.css">
+  <script src="https://kit.fontawesome.com/efcd89efa5.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <h2 class="title">Rock Paper Scissors</h2>
+  <div class="select">
+<button onclick="
+ getRockPaperScissorsResult(playerMove='Rock')
+ ">✊</button>
+<button onclick="
+ getRockPaperScissorsResult(playerMove='Paper')
+ ">✋</button>
+<button onclick="
+ getRockPaperScissorsResult(playerMove='Scissors')
+ ">✌️</button>
+ </div>
+ <div class="score__board">
+  <h3>Scoreboard</h3>
+  <p>Wins: <span id="winsCount">0</span></p>
+  <p>Losses: <span id="lossesCount">0</span></p>
+  <p>Ties: <span id="tiesCount">0</span></p>
+ </div>
+  <div class="result">
+    <h3>Result:</h3>
+    <p id="gameResultMessage"></p>
+</body>
+<script src="user.js"></script>
+
+</html>
